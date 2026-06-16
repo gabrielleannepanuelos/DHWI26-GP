@@ -10,7 +10,7 @@
 3. Houston Methodist Tour
 4. ODEK Tour
 
-> **Random Places Visited
+> **Random Places Visited**
 > - Outside of Dr. Young's Office
 > - Servery
 > - Chaus
